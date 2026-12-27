@@ -13,7 +13,8 @@ pass the tests here. Keep a separate save before you try them.
 
 ## Install
 
-1. Download `homesweethome.elf` from Releases. In `/data/shvi/mods/`, remove any other `.elf` and copy it there. The loader runs one mod.
+1. Download [`download/homesweethome.elf`](download/homesweethome.elf). In `/data/shvi/mods/`, remove any other `.elf` and
+   copy it there. The loader runs one mod.
 2. Start GTA VI and load a save from after the fire.
 3. Send the ScriptHook VI loader (built and tested against the v15.5 sources).
 4. "Key Lento is restored, and yours" appears about three seconds after the save is playable.
