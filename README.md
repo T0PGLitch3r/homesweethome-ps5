@@ -61,6 +61,11 @@ See `CMakeLists.txt`. Needs ps5-payload-sdk v0.50 and scripthook-vi-ps5, branch 
 `vendor/scripthook-vi` at `013488c` (v0.6.0) and the patch in `patches/`. Without the PS5 toolchain file it builds the
 tests: the house logic against a simulated game, and the whole mod inside the PS5 runtime with stand-in natives.
 
+## Credits
+
+- PS5 port: [T0PGLitch3r](https://github.com/T0PGLitch3r), with some help from Claude
+- Original PC mod: [Home Sweet Home](https://github.com/sjackp/Home-Sweet-Home) by sjackp
+
 ## Licenses
 
 House logic, map groups and preset: Home Sweet Home 0.4.0, MIT. ScriptHook VI (runtime, engine, menu): GPL-3.0, which
